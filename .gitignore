@@ -1,0 +1,6 @@
+venv/
+cats_and_dogs/
+cats_and_dogs.zip
+__MACOSX/
+*.keras
+execute_nb.py
